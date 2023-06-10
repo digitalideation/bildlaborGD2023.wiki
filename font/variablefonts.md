@@ -6,8 +6,7 @@
 Part 1:https://vimeo.com/834354007 <br/>
 Part 2: https://vimeo.com/834354137
 
-
-<a href="https://vimeo.com/834354007" target="_blank"><img src="previewTutorial.png" style="border:1px solid grey" width="500" /></a><br/>
+![Image showing preview Videotutorial variable Fonts](previewTutorial.png)
 
 
 # Grillitype 

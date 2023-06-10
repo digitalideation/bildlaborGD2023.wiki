@@ -4,7 +4,8 @@ https://p5js.org/reference/#/p5.Image/copy
 # Videotutorial 
 https://vimeo.com/833985580 <br/>
 
-<a href="https://vimeo.com/833985580" target="_blank"><img src="copy.png" width="500" /></a><br/>
+
+![Image showing preview Videotutorial copy.](copy.png)
 
 # Ein erstes Beispiel
 ```js

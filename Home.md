@@ -11,13 +11,13 @@
 
 
 ## Copy
-<a style="background-color:rgba(10, 0, 150,0.5);font-size:20px;color:rgb(0,255,0)" href="https://github.com/digitalideation/bildlaborGD2023/wiki/copy/copy-loop">Copy, Slitscan, Camera</a>
+<a style="background-color:rgba(10, 0, 150,0.5);font-size:20px;color:rgb(0,255,0)" href="https://github.com/digitalideation/bildlaborGD2023/wiki/copy-loop">Copy, Slitscan, Camera</a>
 
 ## Pixel
 <a style="background-color:rgba(10, 0, 150,0.5);font-size:20px;color:rgb(0,255,0)" href="https://github.com/digitalideation/bildlaborGD2023/wiki/pixel/pixel">Pixel Array Basic Manipulation, Edge Detection, Dither, Sorting, Glitch </a>
 
 ## Font
-<a style="background-color:rgba(10, 0, 150,0.5);font-size:20px;color:rgb(0,255,0)" href="https://github.com/digitalideation/bildlaborGD2023/wiki/font/textToPoint">TextToPoint</a>, <a style="background-color:rgba(10, 0, 150,0.5);font-size:20px;color:rgb(0,255,0)" href="https://github.com/digitalideation/bildlaborGD2023/wiki/font/variablefonts">Variable Fonts CSS und JavaScript</a>
+<a style="background-color:rgba(10, 0, 150,0.5);font-size:20px;color:rgb(0,255,0)" href="https://github.com/digitalideation/bildlaborGD2023/wiki/textToPoints">TextToPoint</a>, <a style="background-color:rgba(10, 0, 150,0.5);font-size:20px;color:rgb(0,255,0)" href="https://github.com/digitalideation/bildlaborGD2023/wiki/variablefonts">Variable Fonts CSS und JavaScript</a>
 
 </div>
 
