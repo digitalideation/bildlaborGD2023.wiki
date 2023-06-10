@@ -5,19 +5,19 @@
 ![Image showing examples with copy and slitscan algorithm.](./readme/slitscan.jpg)
 
 ## Briefing
-<a href="briefing.md">Read</a>
+<a href="https://github.com/digitalideation/bildlaborGD2023/wiki/Briefing">Read</a>
 
 # Experimentierstationen
 
 
 ## Copy
-<a style="background-color:rgba(10, 0, 150,0.5);font-size:20px;color:rgb(0,255,0)" href="copy/copy-loop.md">Copy, Slitscan, Camera</a>
+<a style="background-color:rgba(10, 0, 150,0.5);font-size:20px;color:rgb(0,255,0)" href="https://github.com/digitalideation/bildlaborGD2023/wiki/copy/copy-loop">Copy, Slitscan, Camera</a>
 
 ## Pixel
-<a style="background-color:rgba(10, 0, 150,0.5);font-size:20px;color:rgb(0,255,0)" href="pixel/pixel.md">Pixel Array Basic Manipulation, Edge Detection, Dither, Sorting, Glitch </a>
+<a style="background-color:rgba(10, 0, 150,0.5);font-size:20px;color:rgb(0,255,0)" href="https://github.com/digitalideation/bildlaborGD2023/wiki/pixel/pixel">Pixel Array Basic Manipulation, Edge Detection, Dither, Sorting, Glitch </a>
 
 ## Font
-<a style="background-color:rgba(10, 0, 150,0.5);font-size:20px;color:rgb(0,255,0)" href="font/text2path.md">Text2Point</a>, <a style="background-color:rgba(10, 0, 150,0.5);font-size:20px;color:rgb(0,255,0)" href="font/variablefonts.md">Variable Fonts CSS und JavaScript</a>
+<a style="background-color:rgba(10, 0, 150,0.5);font-size:20px;color:rgb(0,255,0)" href="https://github.com/digitalideation/bildlaborGD2023/wiki/font/textToPoint">TextToPoint</a>, <a style="background-color:rgba(10, 0, 150,0.5);font-size:20px;color:rgb(0,255,0)" href="https://github.com/digitalideation/bildlaborGD2023/wiki/font/variablefonts">Variable Fonts CSS und JavaScript</a>
 
 </div>
 
@@ -52,8 +52,8 @@
 * <a href="https://www.w3schools.com/js/js_events.asp">JavaScript Events </a>
 
 # Texte 
-* <a href="2010_Original_Rosa-Menkman-Glitch-Studies-Manifesto.pdf" target="_blank">Rosa Menkman, Glitch Manifesto</a>
-* <a href="McLuhan_Fiore--Medium is the Massage.pdf" target="_blank">Marshall McLuhan/Quentin Fiore, The Medium is the Message </a>
+* <a href="https://github.com/digitalideation/bildlaborGD2023/wiki/texte/2010_Original_Rosa-Menkman-Glitch-Studies-Manifesto.pdf" target="_blank">Rosa Menkman, Glitch Manifesto</a>
+* <a href="https://github.com/digitalideation/bildlaborGD2023/wiki/texte/McLuhan_Fiore--Medium is the Massage.pdf" target="_blank">Marshall McLuhan/Quentin Fiore, The Medium is the Message </a>
 
 ***
 Copyright HSLU 2023, Hanna Züllig
