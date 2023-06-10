@@ -1,6 +1,11 @@
 # Text 2 Points
 https://p5js.org/reference/#/p5.Font/textToPoints
 
+# Videotutorial
+https://vimeo.com/835009568
+
+<a href="https://vimeo.com/835009568" target="_blank"><img src="previewFontPath.png" width="500" /></a><br/>
+
 # Ein erstes Beispiel
 ```js
 let font;
