@@ -1,4 +1,10 @@
 # Pixel
+# Videotutorial 
+https://vimeo.com/835226995 <br/>
+
+![Image showing preview Videotutorial Pixel Manipulationen](https://github.com/digitalideation/bildlaborGD2023/wiki/font/previewPixel.png)
+
+
 ## Erklärungen zum Pixel Array 
 <a href="https://docs.google.com/presentation/d/104VbNZyDklRJWsJmG86VUrvtpTb2S4PbhuwkliPYxVI/edit?usp=sharing" target="_blank">Slides </a>
 
@@ -38,9 +44,10 @@ function mouseClicked() {
 }
 
 
+
+
 ```
 
-* Ein einfaches p5.js Beispiel https://editor.p5js.org/hzuellig/sketches/dCWv-IqKI
 * <a href="https://www.youtube.com/watch?v=nMUMZ5YRxHI&list=RDCMUCvjgXvBlbQiydffZU7m1_aw" target="_blank">Tutorial</a>
 * Mehr Beispiele <a href="http://www.generative-gestaltung.de/2/" target="_blank">Generative Gestaltung, Sektion Bild (ab P_4_3_1_01)</a> 
 
@@ -53,6 +60,13 @@ function mouseClicked() {
 * Edge Detection Sobel Filter: https://idmnyu.github.io/p5.js-image/Edge/index.html
 * Dither https://editor.p5js.org/codingtrain/sketches/-YkMaf9Ea
 * Dither https://thecodingtrain.com/challenges/90-dithering
+
+# Artists
+* https://ojack.xyz/
+* https://pixelnoizz.wordpress.com/tag/p5-glitch/
+* https://www.horno.eu/en/charlotte-johannesson-takes-us-to-another-world-at-the-museo-reina-sofia/  (Charlotte Johannesson)
+
+
 
 
 
