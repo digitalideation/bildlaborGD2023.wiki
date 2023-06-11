@@ -5,7 +5,7 @@ https://p5js.org/reference/#/p5.Image/copy
 https://vimeo.com/833985580 <br/>
 
 
-![Image showing preview Videotutorial copy.](https://github.com/digitalideation/bildlaborGD2023/wiki/copy/copy.png | width=400 )
+<img src="https://github.com/digitalideation/bildlaborGD2023/wiki/copy/copy.png" width="400"><br/>
 
 # Ein erstes Beispiel
 ```js

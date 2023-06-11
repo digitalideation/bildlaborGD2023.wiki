@@ -4,7 +4,7 @@ https://p5js.org/reference/#/p5.Font/textToPoints
 # Videotutorial
 https://vimeo.com/835009568
 
-![Image showing preview Videotutorial text To Points.](https://github.com/digitalideation/bildlaborGD2023/wiki/font/previewFontPath.png | width=400 )
+<img src="https://github.com/digitalideation/bildlaborGD2023/wiki/font/previewFontPath.png" width="400" ><br/>
 
 # Ein erstes Beispiel
 ```js

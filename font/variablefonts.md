@@ -6,7 +6,7 @@
 Part 1:https://vimeo.com/834354007 <br/>
 Part 2: https://vimeo.com/834354137
 
-![Image showing preview Videotutorial variable Fonts](https://github.com/digitalideation/bildlaborGD2023/wiki/font/previewTutorial.png | width=400 )
+<img src="https://github.com/digitalideation/bildlaborGD2023/wiki/font/previewTutorial.png"" width="400" ><br/>
 
 
 # Grillitype 
