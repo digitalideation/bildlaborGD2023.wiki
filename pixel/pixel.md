@@ -2,7 +2,7 @@
 # Videotutorial 
 https://vimeo.com/835226995 <br/>
 
-![Image showing preview Videotutorial Pixel Manipulationen](https://github.com/digitalideation/bildlaborGD2023/wiki/pixel/previewPixel.png | width=400px)
+![Image showing preview Videotutorial Pixel Manipulationen]<img src="https://github.com/digitalideation/bildlaborGD2023/wiki/pixel/previewPixel.png" width="400">
 
 
 
