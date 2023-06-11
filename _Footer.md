@@ -1,0 +1,1 @@
+Materialien Bildlabor Graphic Design 2023, Copyright HSLU 2023, Hanna Züllig
