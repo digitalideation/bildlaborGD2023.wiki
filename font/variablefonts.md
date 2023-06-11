@@ -6,7 +6,7 @@
 Part 1:https://vimeo.com/834354007 <br/>
 Part 2: https://vimeo.com/834354137
 
-<img src="https://github.com/digitalideation/bildlaborGD2023/wiki/font/previewTutorial.png" width="400" ><br/>
+<img src="https://github.com/digitalideation/bildlaborGD2023/wiki/font/previewTutorial.png" width="400" style="border:1px solid grey" ><br/>
 
 
 # Grillitype 
