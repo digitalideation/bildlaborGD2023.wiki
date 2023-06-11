@@ -2,7 +2,7 @@
 # Videotutorial 
 https://vimeo.com/835226995 <br/>
 
-![Image showing preview Videotutorial Pixel Manipulationen](https://github.com/digitalideation/bildlaborGD2023/wiki/font/previewPixel.png)
+![Image showing preview Videotutorial Pixel Manipulationen](https://github.com/digitalideation/bildlaborGD2023/wiki/pixel/previewPixel.png)
 
 
 ## Erklärungen zum Pixel Array 
