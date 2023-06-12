@@ -86,3 +86,8 @@ canvas {
 Aufgabe: versuche die Scroll Percent in den p5.js Sketch zu integrieren.
 
 
+# Thematische ergänzende Tutorials in p5.js  
+* <a href="https://www.youtube.com/watch?v=cnRD9o6odjk&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&index=18" target="_blank">Schleifen</a>
+* <a href="https://www.youtube.com/watch?v=nicMAoW6u1g&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA" target="_blank">map Function</a>
+* <a href="https://www.youtube.com/watch?v=lMKlnYCvsl0" target="_blank">sinus und cosinus</a>
+* <a href="https://setosa.io/ev/sine-and-cosine/" target="_blank">sinus und cosinus visuell dargestellt</a>
